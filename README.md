@@ -1,4 +1,4 @@
-# Community Field Guide · 附近有同好
+# Asian Americans Stay Together · 屋顶上的中国人
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 

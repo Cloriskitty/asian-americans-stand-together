@@ -18,3 +18,7 @@ header{background:#0c1730;border-color:#26314b;color:#faf7f4}.brand{color:#faf7f
 
 #language{color:#f4eff7;font-size:14px;text-decoration:none;border:1px solid #566078;padding:9px 12px;border-radius:8px;white-space:nowrap}.source-link{font-size:14px;text-underline-offset:4px}html[lang=en] .brand{font-size:18px}html[lang=en] .memorial h2{letter-spacing:0}html[lang=en] .filters{gap:8px}html[lang=en] .memorial-name{overflow-wrap:anywhere}
 @media(max-width:720px){header{gap:8px}.head-right{gap:6px}#language{font-size:12px;padding:8px}.head-right #share{max-width:90px;padding:8px}.brand{font-size:16px;gap:7px}.brand small{letter-spacing:.3px;font-size:7px}html[lang=en] .brand{font-size:14px}html[lang=en] .brand-icon{display:none}html[lang=en] .memorial h2{font-size:25px}html[lang=en] .memorial-actions .donate{font-size:13px}html[lang=en] .views{gap:16px}html[lang=en] .views button{font-size:13px}html[lang=en] .filters .check{font-size:12px}html[lang=en] .memorial-english{font-size:14px}.source-link{display:inline-block;margin-right:16px}}
+
+/* Longer bilingual project name. */
+.brand>span:last-child{min-width:0}.brand small{letter-spacing:1px}html[lang=en] .brand{max-width:440px;line-height:1.25}html[lang=en] .brand small{display:none}
+@media(max-width:720px){header{flex-wrap:wrap}.brand{font-size:17px;flex:1 1 190px}.brand small{font-size:7px;letter-spacing:0}.head-right{margin-left:auto}html[lang=en] .brand{font-size:16px;max-width:210px;flex-basis:180px}.brand-icon{width:32px;height:32px;flex-shrink:0}footer>div{white-space:normal}}
