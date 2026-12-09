@@ -1,22 +1,70 @@
-# 附近有同好 · Community Resource Map
+# Community Field Guide · 附近有同好
 
-按地区、邮编和语言查找华人社群、安全教育与官方许可信息的静态网站。
+[English](README.md) · [简体中文](README.zh-CN.md)
 
-## 本地预览
+A bilingual, mobile-friendly map of Chinese American shooting communities, safety education, ranges and official licensing resources across the US.
+
+**[Open the map](https://community-resource-map-ten.vercel.app/en/)** · [中文版](https://community-resource-map-ten.vercel.app/) · [Suggest a resource](https://github.com/Cloriskitty/community-resource-map/issues)
+
+## What you can do
+
+- Search by US ZIP Code, city or organization name in either language.
+- Find resources within **25, 50, 100 or 150 miles**, with **50 miles** as the default.
+- Filter by state, metro area, resource type and Chinese-language services or materials.
+- Switch between a resource list, map and official licensing information.
+- Switch languages while keeping your search and filters, or share the current URL.
+- Read source links and location details for each entry.
+
+The directory currently includes **17 accessible resources, 12 official portals and 7 leads** awaiting more information. Distances are approximate straight-line distances to city-level locations, not driving routes.
+
+## In memory of Jacky Liang
+
+The homepage remembers Jacky Jie Cai Liang and links directly to the [family fundraiser organized by Jiming Wu](https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway). The site does not collect donations itself. The event summary links to the [Brooklyn District Attorney’s statement](https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/).
+
+## Run locally
+
+Requires Python 3. No package installation or build step is needed to serve the checked-in site.
 
 ```sh
+git clone https://github.com/Cloriskitty/community-resource-map.git
+cd community-resource-map
 python3 -m http.server 8766 --directory dist
 ```
 
-## 部署
+Open `http://localhost:8766/` for Chinese or `http://localhost:8766/en/` for English.
 
-Vercel：Framework Preset 选择 Other，输出目录 dist，无构建步骤。
+## Edit and translate
 
-## 文件
+| File | Purpose |
+| --- | --- |
+| `dist/index.html` | Chinese page and shared structure |
+| `dist/data.js` | Resource directory, coordinates and sources |
+| `dist/app.js` | Search, filters, map and dialogs |
+| `dist/style.css` | Shared responsive styles |
+| `locales/en.json` | Reviewed Chinese-to-English translations |
+| `scripts/build-locales.py` | Generates English pages and bilingual search aliases |
+| `dist/en/` | Generated English site; do not edit directly |
 
-- dist/data.js：资源目录与来源
-- dist/app.js：邮编、范围筛选及地图交互
-- dist/style.css：响应式布局
-- dist/index.html：主页与家属支持链接
+After editing Chinese source text or resource data, update `locales/en.json` and regenerate with **Python 3 and Node.js**:
 
-邮编查询使用 Zippopotam.us，地图使用 Leaflet / OpenStreetMap。默认范围50英里，可选25、50、100、150英里，距离为城市级直线估算。
+```sh
+python3 scripts/build-locales.py
+node --check dist/app.js
+node --check dist/en/app.js
+```
+
+Commit both the sources and generated files. The generator checks for untranslated Chinese text in the English UI. Language routes are `/` and `/en/`; ZIP Codes and filters are preserved in the URL hash.
+
+## Deploy on Vercel
+
+Import this repository with **Framework Preset: Other**, **Root Directory: `./`**, **Output Directory: `dist`** and no build command. `vercel.json` already specifies the output directory. The live project is connected to `main`, so pushes trigger deployment.
+
+## Contribute
+
+See the [bilingual contribution guide](CONTRIBUTING.md). Open an issue or pull request with an organization’s public website, city/state, source and any confirmed language support. Translation fixes and mobile usability improvements are welcome.
+
+## License and credits
+
+Original project code and documentation are released under the [MIT License](LICENSE). Bundled Leaflet uses BSD-2-Clause; the memorial portrait and third-party brands are not covered by the project’s MIT grant. See [third-party notices](THIRD_PARTY_NOTICES.md).
+
+Map: [Leaflet](https://leafletjs.com/) and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). ZIP lookup: [Zippopotam.us](https://www.zippopotam.us/). Initial directory reviewed December 8, 2026.
