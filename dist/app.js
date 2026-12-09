@@ -38,3 +38,5 @@ const params=new URLSearchParams(location.hash.slice(1));if(['25','50','100','15
 if(isZip())searchInput();
 
 $('language').onclick=e=>{e.preventDefault();location.href=$('language').getAttribute('href')+location.hash;};
+
+$('show-rules').onclick=()=>{showView('official');$('official').scrollIntoView({block:'start'});};

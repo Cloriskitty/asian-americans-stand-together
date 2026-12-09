@@ -6,7 +6,7 @@
 
 A bilingual, mobile-friendly map of Chinese American shooting communities, safety education, ranges and official licensing resources across the US.
 
-**[Open the map](https://community-resource-map-ten.vercel.app/en/)** · [中文版](https://community-resource-map-ten.vercel.app/) · [Suggest a resource](https://github.com/Cloriskitty/community-resource-map/issues)
+**[Open the map](https://asian-americans-stand-together.vercel.app/en/)** · [中文版](https://asian-americans-stand-together.vercel.app/) · [Suggest a resource](https://github.com/Cloriskitty/asian-americans-stand-together/issues)
 
 ## What you can do
 
@@ -31,8 +31,8 @@ The homepage remembers Jacky Jie Cai Liang and links directly to the [family fun
 Requires Python 3. No package installation or build step is needed to serve the checked-in site.
 
 ```sh
-git clone https://github.com/Cloriskitty/community-resource-map.git
-cd community-resource-map
+git clone https://github.com/Cloriskitty/asian-americans-stand-together.git
+cd asian-americans-stand-together
 python3 -m http.server 8766 --directory dist
 ```
 
@@ -73,3 +73,13 @@ See the [bilingual contribution guide](CONTRIBUTING.md). Open an issue or pull r
 Original project code and documentation are released under the [MIT License](LICENSE). Bundled Leaflet uses BSD-2-Clause; the memorial portrait and third-party brands are not covered by the project’s MIT grant. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
 Map: [Leaflet](https://leafletjs.com/) and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). ZIP lookup: [Zippopotam.us](https://www.zippopotam.us/). Initial directory reviewed December 8, 2026.
+
+## Rules, eligibility and corrections
+
+State, local and status-based requirements vary. Check purchase, possession, carry and range-use rules separately. A listing or course enrollment does not establish eligibility.
+
+This is a resource directory, not an individual legal or eligibility assessment. Federal, state and local rules may apply together. Citizenship, immigration or visa status, state residency, age and other factors may affect eligibility. Rules for purchase, possession, carry, transport and range use differ. Taking a course, passing an exam or holding one type of permit does not authorize firearm possession or carry everywhere or in every state.
+
+Before acting, check current ATF, state and local requirements and confirm course and venue policies with the provider. Consult a qualified attorney if your status or the applicable rules are unclear. Information may change or contain errors; corrections are welcome.
+
+[ATF FAQs](https://www.atf.gov/firearms/questions-and-answers?textsearch=aliens) · [Report an error](https://github.com/Cloriskitty/asian-americans-stand-together/issues/new)

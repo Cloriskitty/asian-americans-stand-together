@@ -6,7 +6,7 @@
 
 一个支持中英文、适合手机使用的全美华人社群、射击安全教育、靶场与官方许可资源地图。
 
-**[打开中文地图](https://community-resource-map-ten.vercel.app/)** · [English version](https://community-resource-map-ten.vercel.app/en/) · [补充资源](https://github.com/Cloriskitty/community-resource-map/issues)
+**[打开中文地图](https://asian-americans-stand-together.vercel.app/)** · [English version](https://asian-americans-stand-together.vercel.app/en/) · [补充资源](https://github.com/Cloriskitty/asian-americans-stand-together/issues)
 
 ## 怎么用
 
@@ -32,8 +32,8 @@
 需要 Python 3。仓库包含生成好的静态页面，无需安装依赖或构建。
 
 ```sh
-git clone https://github.com/Cloriskitty/community-resource-map.git
-cd community-resource-map
+git clone https://github.com/Cloriskitty/asian-americans-stand-together.git
+cd asian-americans-stand-together
 python3 -m http.server 8766 --directory dist
 ```
 
@@ -74,3 +74,13 @@ node --check dist/en/app.js
 项目原创代码及文档采用 [MIT 许可证](LICENSE)。随项目附带的 Leaflet 使用 BSD-2-Clause；纪念照片和第三方品牌不属于本项目 MIT 授权范围。详见[第三方说明](THIRD_PARTY_NOTICES.md)。
 
 地图使用 [Leaflet](https://leafletjs.com/) 与 [OpenStreetMap](https://www.openstreetmap.org/copyright)，邮编查询使用 [Zippopotam.us](https://www.zippopotam.us/)。初版资料核对日期：2026 年 12 月 8 日。
+
+## 规则、身份与信息更正
+
+各州、地方及身份要求不同。购买、持有、携带和靶场使用的条件请分别核实；目录收录或课程报名不代表具备资格。
+
+本网站是资源目录，不提供个人法律或资格判断。联邦、州和地方规则可能同时适用，公民／移民或签证身份、州内居住情况、年龄等条件可能影响资格。购买、持有、携带、运输及靶场使用的要求并不相同；上课、通过考试或取得某一种证件，不代表可以在所有地点或其他州持枪。
+
+行动前请核对 ATF 与所在州、地方主管部门的最新规定，并向机构确认课程和场地要求；身份或适用规则不明确时，请咨询有资质的律师。资料可能更新或有误，欢迎报告更正。
+
+[ATF 身份相关问答](https://www.atf.gov/firearms/questions-and-answers?textsearch=aliens) · [报告错误](https://github.com/Cloriskitty/asian-americans-stand-together/issues/new)

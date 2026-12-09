@@ -15,8 +15,8 @@ for name in ['index.html', 'data.js', 'app.js']:
         text = text.replace('id="language" href="/en/" lang="en"', 'id="language" href="/" lang="zh-CN"').replace('>English</a>', '>中文</a>')
         text = text.replace('class="brand" href="./"', 'class="brand" href="/en/"')
         text = text.replace('src="data.js"', 'src="en/data.js"').replace('src="app.js"', 'src="en/app.js"')
-        text = text.replace('hreflang="zh-CN" href="https://community-resource-map-ten.vercel.app/"', 'hreflang="zh-CN" href="https://community-resource-map-ten.vercel.app/"')
-        text = text.replace('rel="canonical" href="https://community-resource-map-ten.vercel.app/"', 'rel="canonical" href="https://community-resource-map-ten.vercel.app/en/"')
+        text = text.replace('hreflang="zh-CN" href="https://asian-americans-stand-together.vercel.app/"', 'hreflang="zh-CN" href="https://asian-americans-stand-together.vercel.app/"')
+        text = text.replace('rel="canonical" href="https://asian-americans-stand-together.vercel.app/"', 'rel="canonical" href="https://asian-americans-stand-together.vercel.app/en/"')
     if name == 'app.js':
         text = text.replace("zipLocation.zip+'  nearby'", "'Near '+zipLocation.zip")
     (DIST / 'en' / name).write_text(text)
