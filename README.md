@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
+**Protect Yourself. Learn Firearm Safety. Find Your Community.**
+
 A bilingual, mobile-friendly map of Chinese American shooting communities, safety education, ranges and official licensing resources across the US.
 
 **[Open the map](https://community-resource-map-ten.vercel.app/en/)** · [中文版](https://community-resource-map-ten.vercel.app/) · [Suggest a resource](https://github.com/Cloriskitty/community-resource-map/issues)
@@ -17,9 +19,12 @@ A bilingual, mobile-friendly map of Chinese American shooting communities, safet
 
 The directory currently includes **17 accessible resources, 12 official portals and 7 leads** awaiting more information. Distances are approximate straight-line distances to city-level locations, not driving routes.
 
-## In memory of Jacky Liang
+## Justice for Jacky. Support his family.
 
-The homepage remembers Jacky Jie Cai Liang and links directly to the [family fundraiser organized by Jiming Wu](https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway). The site does not collect donations itself. The event summary links to the [Brooklyn District Attorney’s statement](https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/).
+The homepage remembers Jacky Jie Cai Liang and links directly to the [family fundraiser organized by Jiming Wu](https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway). The site does not collect donations itself.
+
+**#JusticeForJacky #StopAsianHate**
+ The event summary links to the [Brooklyn District Attorney’s statement](https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/).
 
 ## Run locally
 

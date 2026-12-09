@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
+**保护自己。学习枪支安全。找到身边的社群。**
+
 一个支持中英文、适合手机使用的全美华人社群、射击安全教育、靶场与官方许可资源地图。
 
 **[打开中文地图](https://community-resource-map-ten.vercel.app/)** · [English version](https://community-resource-map-ten.vercel.app/en/) · [补充资源](https://github.com/Cloriskitty/community-resource-map/issues)
@@ -17,9 +19,13 @@
 
 目前包含 **17 条可访问资源、12 个官方入口，以及 7 条待补线索**。距离为邮编区域与资源城市之间的直线估算，不是驾车距离。
 
-## 纪念梁杰财，支持他的家人
+## 为梁杰财讨公道，支持他的家人
 
-首页纪念梁杰财（Jacky Jie Cai Liang），并直接链接到 [Jiming Wu 为家属发起的 GoFundMe](https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway)。网站本身不收取捐款。事件简介附有[布鲁克林检察官声明](https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/)作为来源。
+首页纪念梁杰财（Jacky Jie Cai Liang），并直接链接到 [Jiming Wu 为家属发起的 GoFundMe](https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway)。网站本身不收取捐款。
+
+**#JusticeForJacky #StopAsianHate**
+
+事件简介附有[布鲁克林检察官声明](https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/)作为来源。
 
 ## 本地运行
 
