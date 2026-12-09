@@ -1,4 +1,4 @@
-# Asian Americans Stay Together · 屋顶上的中国人
+# Asian Americans Stand Together · 屋顶上的中国人
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
